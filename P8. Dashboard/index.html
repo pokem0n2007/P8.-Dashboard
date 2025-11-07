@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="dashboard">
+    <section class="profile">
+      <div class="profile-card">
+        <img src="assets/images/avatar-femail.png" alt="User" class="avatar">
+        <div class="profile-info">
+          <p>Report for</p>
+          <h1>Julia<br>Danilenko</h1>
+        </div>
+      </div>
+      <div class="time-select">
+        <button class="active" data-time="daily">Daily</button>
+        <button data-time="weekly">Weekly</button>
+      </div>
+    </section>
+
+    <section class="cards" id="cards-container">
+      <!-- Карточки додаються динамічно через JS -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
